@@ -1,21 +1,9 @@
-# bun-react-template
+# Sealith landing page
 
-To install dependencies:
+The website for Sealith. It's a plain static site with no build step.
 
-```bash
-bun install
-```
+- The page is in `site/index.html`
+- Images are in `site/assets/`
+- Netlify publishes the `site` folder and deploys automatically from `main`
 
-To start a development server:
-
-```bash
-bun dev
-```
-
-To run for production:
-
-```bash
-bun start
-```
-
-This project was created using `bun init` in bun v1.3.10. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+To preview it, open `site/index.html` in a browser.
